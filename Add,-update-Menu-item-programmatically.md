@@ -22,6 +22,7 @@ Override methods in Activity:
 
     @Override
     public boolean onPrepareOptionsMenu(Menu menu) {
+        // update visability
         menu.findItem(R.id.menu_artists).setVisible(true);
         menu.findItem(R.id.menu_albums).setVisible(false);
 
